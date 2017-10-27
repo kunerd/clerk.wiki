@@ -22,6 +22,8 @@ git clone https://github.com/kunerd/clerk.git
 ```
 
 ## Setting up the cross toolchain
+Before we can build applications that can be executed on a RaspberryPi (our target), we need to install a cross toolchain on our PC (Host). After that we also need to tell cargo how and where to find this toolchain. 
+
 1. Download the RaspberryPi tools:
     ```
     git clone https://github.com/raspberrypi/tools
@@ -41,3 +43,6 @@ Now that we are able to cross compile Rust source code, we will try to compile t
 ```
 cargo build --example raspberry_hello_world --target arm-unknown-linux-gnueabihf
 ```
+
+## Copy and run the executable 
+TODO
