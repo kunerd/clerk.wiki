@@ -1,3 +1,5 @@
+This how-to is currently a work in progress.
+
 # How-to - use HD44780 LCD from Rust
 This How-to will show you how to connect a HD44780 compliant LCD display to a RaspberryPi B+ v1.2 and control it via **clerk**, which is a hardware agnostic HD44780 driver written in **Rust**. The executable will be cross compiled on a Host (PC or Laptop) and send to the Target (RaspberryPi).
 
