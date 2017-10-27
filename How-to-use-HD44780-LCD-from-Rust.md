@@ -42,9 +42,25 @@ Now we should be able to cross compile Rust applications for the RaspberryPi. Fo
 
 ## Cross compile the `raspberry_hello_world` example application
 Now that we are able to cross compile Rust source code, we will try to compile the `raspberry_hello_world` example shipped with clerk. To create the executable for usage on your RaspberryPi run the following command:
+
 ```
 cargo build --example raspberry_hello_world --target arm-unknown-linux-gnueabihf
 ```
 
+Now that we have created a binary of the Hello world application, we only need to upload and run it on the RaspberyPI like described in the next section. 
+
 ## Copy and run the executable 
-TODO
+To run the _Hello world_ application we need to upload it on to the RaspberryPi, first. After that we connect to the PI via ssh and run the application.
+
+1. Upload the binary on to the PI:
+    ```
+    scp target/arm-unknown-linux-gnueabihf/debug/examples/raspberry_read pi@<IP_ADDRESS_OF_PI>:~
+    ```
+    where `<IP_ADDRESS_OF_PI>` has to be replaced by the IP address of your RaspberryPi.
+
+2. Connect to the Pi and run the executeable:
+    ```
+    ssh pi@<IP_ADDRESS_OF_PI>
+    ./rasberry_hello_world
+    ```
+The display should now show the message `Hello world!`.
