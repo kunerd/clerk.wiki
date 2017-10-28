@@ -54,7 +54,7 @@ To run the _Hello world_ application we need to upload it on to the RaspberryPi,
 
 1. Upload the binary on to the PI:
     ```
-    scp target/arm-unknown-linux-gnueabihf/debug/examples/raspberry_read pi@<IP_ADDRESS_OF_PI>:~
+    scp target/arm-unknown-linux-gnueabihf/debug/examples/raspberry_hello_world pi@<IP_ADDRESS_OF_PI>:~
     ```
     where `<IP_ADDRESS_OF_PI>` has to be replaced by the IP address of your RaspberryPi.
 
