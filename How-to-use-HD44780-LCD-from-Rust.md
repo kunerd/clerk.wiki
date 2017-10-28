@@ -3,7 +3,7 @@ This how-to is currently a work in progress.
 # How-to - use HD44780 LCD from Rust
 This How-to will show you how to connect a HD44780 compliant LCD display to a RaspberryPi B+ v1.2 and control it via **clerk**, which is a hardware agnostic HD44780 driver written in **Rust**. The executable will be cross compiled on a Host (PC or Laptop) and send to the Target (RaspberryPi).
 
-## Hardware setup
+## Hardware setup - write only
 The hardware setup is described for a `RaspberryPi B+ v1.2` but should be easily adaptable for other versions, too. We will use the 4-bit data mode, which requires only four data lines to be connected. Later we will see how to extend this setup to enable read access, which can be used to read the busy flag and the current cursor address as well as the RAM of the display. The following list shows the pin setup using the `GPIO` numbering scheme:
 
 ```
@@ -64,3 +64,6 @@ To run the _Hello world_ application we need to upload it on to the RaspberryPi,
     ./rasberry_hello_world
     ```
 The display should now show the message `Hello world!`.
+
+## Hardware setup - read/write
+ coming soon ...
