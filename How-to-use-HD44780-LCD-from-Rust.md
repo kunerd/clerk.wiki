@@ -30,8 +30,9 @@ Before we can build applications that can be executed on a RaspberryPi (our targ
     ```
     git clone https://github.com/raspberrypi/tools
     ```
+2. TODO: get compiler and stdlib
 
-2. Add the file `.cargo/config` with the following content:
+3. Add the file `.cargo/config` with the following content:
     ```
     [target.arm-unknown-linux-gnueabihf]
     linker = "<PATH_TO_PI_TOOLS>/arm-bcm2708/arm-rpi-4.9.3-linux-gnueabihf/bin/arm-linux-gnueabihf-gcc"
