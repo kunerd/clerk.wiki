@@ -15,7 +15,7 @@ The hardware setup is described for a `RaspberryPi B+ v1.2` but should be easily
  GPIO 26      - data bus 6
  GPIO 20      - data bus 7
 ```
-TODO: add connection schematic and describe voltage divider for read operations
+![how-to-write-only](https://user-images.githubusercontent.com/1430650/36748137-4029e018-1bf7-11e8-8b57-8158dbb482f1.png)
 
 ## Getting clerk
 Use the following command to clone clerk with all its examples into your current directory:
