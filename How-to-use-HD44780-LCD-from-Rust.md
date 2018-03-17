@@ -30,7 +30,11 @@ Before we can build applications that can be executed on a RaspberryPi (our targ
     ```
     git clone https://github.com/raspberrypi/tools
     ```
-2. TODO: get compiler and stdlib
+2. Install `build-essential` package containing common build tools like compiler and stdlib:
+    ```
+    $ sudo apt-get install build-essential 
+    ```
+    ***Note:** This step might slightly differ for the various operating systems.*
 
 3. Add the file `.cargo/config` with the following content:
     ```
